@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard analyzing sales for Bean Cafe (3 branches, August to November).
 
-![Dashboard](Dashboard.png)
+![Dashboard](Dashboard.PNG)
 
 ## Key Insights
 - Monthly sales grew from 4,485 EGP in August to 8,435 EGP in November
