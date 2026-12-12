@@ -1,6 +1,6 @@
 # Bean Cafe | Sales Performance Dashboard
 
-An interactive Excel dashboard analyzing sales for Bean Cafe (3 branches, August to November).
+An interactive Excel dashboard analyzing sales for Bean Cafe.
 
 ![Dashboard](Dashboard.PNG)
 
